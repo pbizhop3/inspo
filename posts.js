@@ -12,7 +12,7 @@ const IG = "https://www.instagram.com/";
 window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
-  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, circa 2022", tags: ["Project"] },
+  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
   { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
   { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
 
