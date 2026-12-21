@@ -14,6 +14,7 @@ window.PINS = [
 
   // ---- Saved from "inspo notion" ----
   // ---- Featured (shows first) ----
+  { ig: IG + "reel/DhJCUEYAQNW/", tags: ["Design"] },
   { ig: IG + "p/DgpwtysjbYT/", tags: ["Art"] },
   { ig: IG + "p/DhLcFlxmoGC/", tags: ["Art"] },
   { ig: IG + "reel/DhBTWNgxzuN/", tags: ["Art"] },
