@@ -15,6 +15,7 @@ window.PINS = [
   { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
 
   // ---- Saved from "inspo notion" ----
+  { ig: IG + "p/Dg9RB9otkbq/", tags: ["Engineering"] },
   { img: "images/skoldberg-art-barn.jpg", title: "Skoldberg Art Barn", tags: ["Design"], link: "https://www.instagram.com/erikskoldberg/" },
   { ig: IG + "reel/DfqiSr0BqAq/", tags: ["Engineering"] },
   { ig: IG + "reel/DgrhFdMp5xy/", tags: ["Art"] },
