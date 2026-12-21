@@ -13,6 +13,24 @@ window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
+  // ---- Saved from "imspo notion 2" ----
+  { ig: IG + "reel/DhNqgnkCPDF/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "p/DghscfSILpa/", tags: ["Art"] },
+  { ig: IG + "p/DfKi-P1srYS/", tags: ["Art/Frames"] },
+  { ig: IG + "p/DgYOnpvlStC/", tags: ["Design/Architectural"] },
+  { ig: IG + "p/Dg-IF2VyU7i/", tags: ["Art/Frames"] },
+  { ig: IG + "reel/Dg-90tgBUVr/", tags: ["Engineering"] },
+  { ig: IG + "reel/DgqWJDGhun2/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DfDMKjiSqFz/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DgDI4eNI_M1/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/Df6dCTnMZkX/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DgHAjeSSjd1/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DeNo3lWzLJF/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DgE9VIYSKvo/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/Df9XOPRhgWJ/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "p/DhNkh-NxutI/", tags: ["Design"] },
+  { ig: IG + "reel/DgaXZfiAAiW/", tags: ["Art/Audio Visual"] },
+  { ig: IG + "reel/DdsXw44opjv/", tags: ["Art/Audio Visual"] },
   // ---- Saved from "inspo notion" ----
   { img: "images/overhead-cable-trolley.jpg", title: "Overhead cable carriage trolley, design_mecanique", tags: ["Design/Mechanical"], link: "https://www.instagram.com/design_mecanique/" },
   { img: "images/odpomery-boathouse.jpg", title: "Young modernists celebrate a boathouse, odpomery", tags: ["Design/Architectural"], link: "https://www.instagram.com/odpomery/" },
