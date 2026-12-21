@@ -22,7 +22,8 @@
     <a href="https://www.instagram.com/_pbishop_/">@_pbishop_</a>
   </footer>
 
-  <script src="posts.js"></script>
+  <!-- Load posts.js fresh every visit so new pins show up right away -->
+  <script>document.write('<script src="posts.js?v=' + Date.now() + '"><\/script>')</script>
   <script src="app.js"></script>
   <!-- Instagram's official embed script: turns each post link into the real post -->
   <script async src="https://www.instagram.com/embed.js"></script>
