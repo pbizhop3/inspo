@@ -23,6 +23,7 @@ window.PINS = [
   { ig: IG + "reel/Cs4Ezf2pWKF/", tags: ["Design"] },
   { ig: IG + "reel/C1aft88vqjx/", tags: ["Design"] },
   // ---- Rest of the collection ----
+  { ig: IG + "reel/DhEFyG8zS0r/", tags: [] },
   { ig: IG + "p/DhHd_3hm18F/", tags: ["Writing"] },
   { ig: IG + "p/Dg5EAjMtc1q/", tags: ["Design"] },
   { ig: IG + "p/DW67Vo-gpwa/", tags: ["Writing"] },
