@@ -14,6 +14,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo notion" ----
+  { img: "images/odpomery-boathouse.jpg", title: "Young modernists celebrate a boathouse, odpomery", tags: ["Design/Architectural"], link: "https://www.instagram.com/odpomery/" },
   { img: "images/ken-kurojiro-145x112.jpg", title: "ken_kurojiro, 145.5×112cm", tags: ["Art/Frames"], link: "https://www.instagram.com/ken_kurojiro/" },
   { img: "images/glowing-clouds.jpg", title: "Glowing clouds", tags: ["Art/Frames"], link: "" },
   { img: "images/cat-prism-light.jpg", title: "Cat in prism light", tags: ["Art/Frames"], link: "" },
