@@ -1,0 +1,62 @@
+:root {
+  --bg: #f4f1ea;
+  --ink: #16181b;
+  --muted: #6b6e73;
+  --accent: #e8552a;
+  --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121314; --ink: #f1efe9; --muted: #9a9ca0; --card: #1d1f21; }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 Inter, system-ui, sans-serif;
+}
+
+header { padding: 48px 20px 20px; max-width: 1400px; margin: 0 auto; }
+h1 { font: 700 clamp(32px, 6vw, 56px)/1.05 "Space Grotesk", sans-serif; margin: 0 0 8px; }
+header p { color: var(--muted); margin: 0 0 24px; }
+
+/* Filter buttons */
+#filters { display: flex; flex-wrap: wrap; gap: 8px; }
+#filters button {
+  font: 500 15px Inter, sans-serif;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+#filters button.on { background: var(--ink); color: var(--bg); }
+
+/* The Pinterest part: CSS columns make a masonry layout for free */
+#board {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  columns: 340px;        /* as many 340px+ columns as fit */
+  column-gap: 16px;
+}
+.pin {
+  break-inside: avoid;   /* keeps a card from splitting across columns */
+  margin-bottom: 16px;
+  background: var(--card);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.pin img { display: block; width: 100%; }
+.pin .cap { padding: 12px 14px; font-weight: 500; }
+.pin .cap a { color: inherit; }
+
+/* Tidy up Instagram's embed so it fills the card */
+.pin .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; border: 0 !important; border-radius: 0 !important; }
+.pin .loading { display: block; padding: 40px 16px; text-align: center; color: var(--muted); text-decoration: none; }
+
+#sentinel { height: 1px; }
+footer { text-align: center; padding: 30px; }
+footer a { color: var(--accent); font-weight: 500; }

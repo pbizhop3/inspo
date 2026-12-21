@@ -1,0 +1,56 @@
+// Builds the board from window.PINS (in posts.js).
+// Loads 12 pins at a time as you scroll, because Instagram embeds are heavy.
+
+const BATCH = 12;
+const board = document.getElementById("board");
+const filters = document.getElementById("filters");
+const sentinel = document.getElementById("sentinel");
+
+let active = "All";   // current filter
+let list = [];        // pins matching the filter
+let shown = 0;        // how many of them are on screen
+
+// One card's HTML
+function card(pin) {
+  if (pin.ig) {
+    // Instagram's embed.js replaces this blockquote with the real post
+    return `<div class="pin"><blockquote class="instagram-media" data-instgrm-permalink="${pin.ig}" data-instgrm-version="14">
+      <a class="loading" href="${pin.ig}" target="_blank" rel="noopener">Loading post…</a></blockquote></div>`;
+  }
+  const title = pin.link ? `<a href="${pin.link}" target="_blank" rel="noopener">${pin.title}</a>` : pin.title;
+  return `<div class="pin"><img src="${pin.img}" alt="${pin.title}" loading="lazy">
+    <div class="cap">${title}</div></div>`;
+}
+
+// Add the next batch of cards
+function more() {
+  if (shown >= list.length) return;
+  board.insertAdjacentHTML("beforeend", list.slice(shown, shown + BATCH).map(card).join(""));
+  shown += BATCH;
+  if (window.instgrm) window.instgrm.Embeds.process();
+}
+
+// Show only pins with this tag
+function show(tag) {
+  active = tag;
+  list = tag === "All" ? PINS : PINS.filter(p => p.tags.includes(tag));
+  shown = 0;
+  board.innerHTML = "";
+  drawFilters();
+  more();
+}
+
+// Filter buttons, built from every tag used in posts.js
+function drawFilters() {
+  const tags = ["All", ...new Set(PINS.flatMap(p => p.tags))];
+  filters.innerHTML = tags.map(t => `<button class="${t === active ? "on" : ""}">${t}</button>`).join("");
+  filters.querySelectorAll("button").forEach(b => b.onclick = () => show(b.textContent));
+}
+
+// Load more when you scroll near the bottom
+new IntersectionObserver(e => { if (e[0].isIntersecting) more(); }, { rootMargin: "800px" }).observe(sentinel);
+
+// embed.js loads async; process anything already on the page once it arrives
+window.addEventListener("load", () => window.instgrm && window.instgrm.Embeds.process());
+
+show("All");
