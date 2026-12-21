@@ -139,7 +139,7 @@ window.PINS = [
   { ig: IG + "p/Dg5O6LcDfuA/", tags: ["Design"] },
   { ig: IG + "p/DhMtDWERz1_/", tags: [] },
   { ig: IG + "p/Dg2oXrNIapT/", tags: ["Engineering"] },
-  { ig: IG + "reel/DeT3ZnQDY4m/", tags: ["Art/Audio Visual", "Engineering"] },
+  { ig: IG + "reel/DeT3ZnQDY4m/", tags: ["Engineering"] },
 
   // ---- Added Dec 21 (missed in first pass) ----
   { ig: IG + "p/DKpCONXCJe9/", tags: ["Art/Writing"] },
