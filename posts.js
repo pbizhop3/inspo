@@ -12,10 +12,6 @@ const IG = "https://www.instagram.com/";
 window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
-  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
-  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
-  { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
-  { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
 
   // ---- Saved from "inspo notion" ----
   { ig: IG + "reel/DhLuQPovJUP/", tags: ["Art"] },
@@ -53,6 +49,11 @@ window.PINS = [
   // ---- Rest of the collection ----
   { ig: IG + "reel/DhA8V_xxwEK/", tags: ["Design/Mechanical"] },
   { ig: IG + "reel/Dd9Fa6dteth/", tags: ["Art/Music"] },
+  // ---- Your projects (moved down 33) ----
+  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
+  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
+  { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
+  { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
   { ig: IG + "reel/Deo0K8MuguD/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/DgxOFB0glRd/", tags: ["Art/Music"] },
   { ig: IG + "p/DhG_fvKkW2s/", tags: ["Engineering"] },
