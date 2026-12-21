@@ -22,7 +22,9 @@ h1 { font: 700 clamp(32px, 6vw, 56px)/1.05 "Space Grotesk", sans-serif; margin: 
 header p { color: var(--muted); margin: 0 0 24px; }
 
 /* Filter buttons */
-#filters { display: flex; flex-wrap: wrap; gap: 8px; }
+#filters { display: flex; flex-direction: column; gap: 10px; }
+#filters .row { display: flex; flex-wrap: wrap; gap: 8px; }
+#filters .sub button { font-size: 13px; padding: 7px 14px; border-width: 1px; }
 #filters button {
   font: 500 15px Inter, sans-serif;
   padding: 10px 18px;

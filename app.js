@@ -30,21 +30,33 @@ function more() {
   if (window.instgrm) window.instgrm.Embeds.process();
 }
 
+// A pin matches a tag if it has that tag, or a subfolder of it ("Design" matches "Design/Mechanical")
+const has = (p, tag) => p.tags.some(t => t === tag || t.startsWith(tag + "/"));
+
 // Show only pins with this tag
 function show(tag) {
   active = tag;
-  list = tag === "All" ? PINS : PINS.filter(p => p.tags.includes(tag));
+  list = tag === "All" ? PINS : PINS.filter(p => has(p, tag));
   shown = 0;
   board.innerHTML = "";
   drawFilters();
   more();
 }
 
-// Filter buttons, built from every tag used in posts.js
+// Filter buttons, built from every tag used in posts.js.
+// Tags like "Design/Mechanical" become subfolders shown in a second row under Design.
 function drawFilters() {
-  const tags = ["All", ...new Set(PINS.flatMap(p => p.tags))];
-  filters.innerHTML = tags.map(t => `<button class="${t === active ? "on" : ""}">${t}</button>`).join("");
-  filters.querySelectorAll("button").forEach(b => b.onclick = () => show(b.textContent));
+  const all = [...new Set(PINS.flatMap(p => p.tags))];
+  const top = ["All", ...new Set(all.map(t => t.split("/")[0]))];
+  const parent = active.split("/")[0];
+  const subs = all.filter(t => t.startsWith(parent + "/"));
+  const btn = (tag, label, on) => `<button data-tag="${tag}" class="${on ? "on" : ""}">${label}</button>`;
+  let html = `<div class="row">${top.map(t => btn(t, t, t === parent)).join("")}</div>`;
+  if (subs.length) {
+    html += `<div class="row sub">${btn(parent, "All " + parent, active === parent)}${subs.map(t => btn(t, t.split("/")[1], t === active)).join("")}</div>`;
+  }
+  filters.innerHTML = html;
+  filters.querySelectorAll("button").forEach(b => b.onclick = () => show(b.dataset.tag));
 }
 
 // Load more when you scroll near the bottom
