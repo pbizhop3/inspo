@@ -28,7 +28,6 @@ window.PINS = [
   { ig: IG + "reel/DeNo3lWzLJF/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DgE9VIYSKvo/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/Df9XOPRhgWJ/", tags: ["Art/Audio Visual"] },
-  { ig: IG + "p/DhNkh-NxutI/", tags: ["Design"] },
   { ig: IG + "reel/DgaXZfiAAiW/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DdsXw44opjv/", tags: ["Art/Audio Visual"] },
   // ---- Saved from "inspo notion" ----
