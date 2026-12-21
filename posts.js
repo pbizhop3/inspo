@@ -94,6 +94,7 @@ window.PINS = [
   { ig: IG + "p/CzqfvN5MAUF/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/CzUrxbxuYFS/", tags: ["Design/Architectural"] },
   { ig: IG + "p/C1XLDbhILpd/", tags: ["Design/Architectural"] },
+  { img: "images/performance-and-the-mirror.jpg", title: "The Performance and the Mirror, 2024", tags: ["Project"], link: "performance-and-the-mirror.pdf" },
   { ig: IG + "p/C5nio5Crr4j/", tags: ["Design/Architectural"] },
   { ig: IG + "p/C4XwK4cIHxj/", tags: ["Design/Architectural"] },
   { ig: IG + "p/CnZkiHOrDF6/", tags: ["Design/Architectural"] },
