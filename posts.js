@@ -13,6 +13,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo notion" ----
+  { ig: IG + "reel/Dd7Zi_UqeU4/", tags: ["Music"] },
   { ig: IG + "reel/DgLTbuQhRfo/", tags: ["Music"] },
   { ig: IG + "reel/DhLeTwHOLie/", tags: ["Engineering"] },
   // ---- Featured (shows first) ----
