@@ -19,6 +19,7 @@ window.PINS = [
   { img: "images/ken-kurojiro-145x112.jpg", title: "ken_kurojiro, 145.5×112cm", tags: ["Art/Frames"], link: "https://www.instagram.com/ken_kurojiro/" },
   { img: "images/glowing-clouds.jpg", title: "Glowing clouds", tags: ["Art/Frames"], link: "" },
   { img: "images/cat-prism-light.jpg", title: "Cat in prism light", tags: ["Art/Frames"], link: "" },
+  { ig: IG + "reel/Dg2pdploxuR/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/Dg3F_p9Nejn/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DhIztEYvgje/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/Dff3Qpbo5yX/", tags: ["Art"] },
