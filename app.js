@@ -17,6 +17,11 @@ function card(pin) {
     return `<div class="pin"><blockquote class="instagram-media" data-instgrm-permalink="${pin.ig}" data-instgrm-version="14">
       <a class="loading" href="${pin.ig}" target="_blank" rel="noopener">Loading post…</a></blockquote></div>`;
   }
+  if (pin.yt) {
+    // YouTube video: pin.yt is the video ID
+    return `<div class="pin"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${pin.yt}" title="${pin.title || "YouTube video"}"
+      loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>${pin.title ? `<div class="cap">${pin.title}</div>` : ""}</div>`;
+  }
   const title = pin.link ? `<a href="${pin.link}" target="_blank" rel="noopener">${pin.title}</a>` : pin.title;
   return `<div class="pin"><img src="${pin.img}" alt="${pin.title}" loading="lazy">
     <div class="cap">${title}</div></div>`;
