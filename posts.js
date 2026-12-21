@@ -54,7 +54,6 @@ window.PINS = [
   { ig: IG + "reel/Dd9Fa6dteth/", tags: ["Art/Music"] },
   // ---- Your projects (moved down 33) ----
   { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
-  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
   { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
   { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
   { ig: IG + "reel/Deo0K8MuguD/", tags: ["Design/Architectural"] },
@@ -190,4 +189,5 @@ window.PINS = [
   { ig: IG + "p/Db0UGf9G4gc/", tags: [] },
   { ig: IG + "p/DaO4fcxjBuQ/", tags: ["Design/Architectural"] },
   { ig: IG + "p/DgxcN5ItB6Y/", tags: [] },
+  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
 ];
