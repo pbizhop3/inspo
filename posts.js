@@ -14,6 +14,9 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo notion" ----
+  { img: "images/ken-kurojiro-145x112.jpg", title: "ken_kurojiro, 145.5×112cm", tags: ["Art/Frames"], link: "https://www.instagram.com/ken_kurojiro/" },
+  { img: "images/glowing-clouds.jpg", title: "Glowing clouds", tags: ["Art/Frames"], link: "" },
+  { img: "images/cat-prism-light.jpg", title: "Cat in prism light", tags: ["Art/Frames"], link: "" },
   { ig: IG + "reel/DhIztEYvgje/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/Dff3Qpbo5yX/", tags: ["Art"] },
   { ig: IG + "reel/DgxnLeWtmOh/", tags: ["Engineering"] },
