@@ -14,6 +14,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo notion" ----
+  { ig: IG + "reel/DfOt7G8g3Si/", tags: ["Art"] },
   { ig: IG + "reel/DhLuQPovJUP/", tags: ["Art"] },
   { ig: IG + "p/Dg9RB9otkbq/", tags: ["Engineering"] },
   { img: "images/skoldberg-art-barn.jpg", title: "Skoldberg Art Barn", tags: ["Design/Architectural"], link: "https://www.instagram.com/erikskoldberg/" },
