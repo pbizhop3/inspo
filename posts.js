@@ -53,9 +53,9 @@ window.PINS = [
   { ig: IG + "reel/DhA8V_xxwEK/", tags: ["Design/Mechanical"] },
   { ig: IG + "reel/Dd9Fa6dteth/", tags: ["Art/Music"] },
   // ---- Your projects (moved down 33) ----
-  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
   { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
   { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
+  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
   { ig: IG + "reel/Deo0K8MuguD/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/DgxOFB0glRd/", tags: ["Art/Music"] },
   { ig: IG + "p/DhG_fvKkW2s/", tags: ["Engineering"] },
