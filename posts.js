@@ -19,7 +19,6 @@ window.PINS = [
   { img: "images/skoldberg-art-barn.jpg", title: "Skoldberg Art Barn", tags: ["Design"], link: "https://www.instagram.com/erikskoldberg/" },
   { ig: IG + "reel/DfqiSr0BqAq/", tags: ["Engineering"] },
   { ig: IG + "reel/DgrhFdMp5xy/", tags: ["Art"] },
-  { ig: IG + "reel/DhEJwOzhqxJ/", tags: ["Art"] },
   { ig: IG + "reel/Dg5kIkyyCc-/", tags: ["Art"] },
   { ig: IG + "reel/DhA05M3Ispa/", tags: ["Engineering"] },
   { ig: IG + "reel/DezJVO5MADx/", tags: ["Art"] },
