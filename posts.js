@@ -12,8 +12,8 @@ window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
-  { ig: IG + "p/Dg--C26H379/", tags: ["Art"] },
   // ---- Saved from "inspo notion" ----
+  { ig: IG + "p/Dg--C26H379/", tags: ["Art"] },
   { ig: IG + "reel/DhBXSpfJP0q/", tags: ["Music"] },
   { ig: IG + "reel/Dd7Zi_UqeU4/", tags: ["Music"] },
   { ig: IG + "reel/DgLTbuQhRfo/", tags: ["Music"] },
