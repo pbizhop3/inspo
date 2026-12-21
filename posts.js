@@ -11,6 +11,7 @@ const IG = "https://www.instagram.com/";
 window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
+  { img: "images/floor-plan.jpg", title: "Floor plan", tags: ["Project"], link: "" },
 
   // ---- Saved from "inspo notion" ----
   { ig: IG + "reel/DfqiSr0BqAq/", tags: ["Engineering"] },
