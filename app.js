@@ -47,7 +47,9 @@ function show(tag) {
 // Tags like "Design/Mechanical" become subfolders shown in a second row under Design.
 function drawFilters() {
   const all = [...new Set(PINS.flatMap(p => p.tags))];
-  const top = ["All", ...new Set(all.map(t => t.split("/")[0]))];
+  const LAST = ["Project"];  // tabs pinned to the end
+  const names = [...new Set(all.map(t => t.split("/")[0]))];
+  const top = ["All", ...names.filter(t => !LAST.includes(t)), ...LAST.filter(t => names.includes(t))];
   const parent = active.split("/")[0];
   const subs = all.filter(t => t.startsWith(parent + "/"));
   const btn = (tag, label, on) => `<button data-tag="${tag}" class="${on ? "on" : ""}">${label}</button>`;
