@@ -53,7 +53,9 @@ function show(tag) {
 function drawFilters() {
   const all = [...new Set(PINS.flatMap(p => p.tags))];
   const LAST = ["Project"];  // tabs pinned to the end
-  const names = [...new Set(all.map(t => t.split("/")[0]))];
+  const ORDER = ["Art", "Design", "Engineering", "Vibecode"];  // tab order; any other tag comes after these
+  const rank = t => ORDER.includes(t) ? ORDER.indexOf(t) : ORDER.length;
+  const names = [...new Set(all.map(t => t.split("/")[0]))].sort((a, b) => rank(a) - rank(b));
   const top = ["All", ...names.filter(t => !LAST.includes(t)), ...LAST.filter(t => names.includes(t))];
   const parent = active.split("/")[0];
   const subs = all.filter(t => t.startsWith(parent + "/"));

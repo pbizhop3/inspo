@@ -13,13 +13,25 @@ window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
+  // ---- Saved from "inspo 3" ----
+  { ig: IG + "reel/Dgue8U0xBEh/", tags: ["Vibecode"] },
+  { ig: IG + "reel/DfqOgGco3yg/", tags: ["Vibecode"] },
+  { ig: IG + "reel/DhHFLgiqnas/", tags: ["Vibecode"] },
+  { ig: IG + "reel/DgqKCf5OzA1/", tags: ["Vibecode", "Engineering"] },
+  { ig: IG + "reel/DhMc-pZhhwt/", tags: ["Design/Architectural"] },
+  { ig: IG + "reel/DhOQaKfSfoE/", tags: ["Vibecode"] },
+  { ig: IG + "p/DhBupH6sh_e/", tags: ["Design/Architectural"] },
+  { ig: IG + "p/DhNe9SVxFFG/", tags: ["Engineering"] },
+  { ig: IG + "p/DbxRWrNjEVI/", tags: ["Design/Architectural"] },
   // ---- Saved from "imspo notion 2" ----
+  { ig: IG + "reel/DhPJzPYt-F-/", tags: ["Vibecode"] },
+  { ig: IG + "p/Dg4MQxjElbm/", tags: ["Art/Writing"] },
   { ig: IG + "reel/DhNqgnkCPDF/", tags: ["Art/Audio Visual"] },
   { ig: IG + "p/DghscfSILpa/", tags: ["Art"] },
   { ig: IG + "p/DfKi-P1srYS/", tags: ["Art/Frames"] },
   { ig: IG + "p/DgYOnpvlStC/", tags: ["Design/Architectural"] },
   { ig: IG + "p/Dg-IF2VyU7i/", tags: ["Art/Frames"] },
-  { ig: IG + "reel/Dg-90tgBUVr/", tags: ["Engineering"] },
+  { ig: IG + "reel/Dg-90tgBUVr/", tags: ["Engineering", "Vibecode"] },
   { ig: IG + "reel/DgqWJDGhun2/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DfDMKjiSqFz/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DgDI4eNI_M1/", tags: ["Art/Audio Visual"] },
