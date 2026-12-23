@@ -25,7 +25,6 @@ window.PINS = [
   { ig: IG + "reel/DhMc-pZhhwt/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/DhOQaKfSfoE/", tags: ["Vibecode"] },
   { ig: IG + "p/DhBupH6sh_e/", tags: ["Design/Architectural"] },
-  { ig: IG + "p/DhNe9SVxFFG/", tags: ["Engineering"] },
   { ig: IG + "p/DbxRWrNjEVI/", tags: ["Design/Architectural"] },
   // ---- Saved from "imspo notion 2" ----
   { ig: IG + "reel/DhPJzPYt-F-/", tags: ["Vibecode"] },
@@ -75,6 +74,7 @@ window.PINS = [
   { ig: IG + "reel/Dd7Zi_UqeU4/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DgLTbuQhRfo/", tags: ["Art/Audio Visual"] },
   { ig: IG + "reel/DhLeTwHOLie/", tags: ["Engineering"] },
+  { ig: IG + "p/DhNe9SVxFFG/", tags: ["Engineering"] },
   // ---- Featured (shows first) ----
   { ig: IG + "reel/DhJCUEYAQNW/", tags: ["Design/Mechanical"] },
   { ig: IG + "p/DgpwtysjbYT/", tags: ["Art"] },
