@@ -66,3 +66,20 @@ footer a { color: var(--accent); font-weight: 500; }
 /* YouTube embeds: 16:9 box */
 .pin .yt { position: relative; aspect-ratio: 16 / 9; }
 .pin .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Carousel: several photos in one card */
+.carousel { position: relative; }
+.carousel .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.carousel .slides::-webkit-scrollbar { display: none; }
+.carousel .slides img { flex: 0 0 100%; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; scroll-snap-align: start; scroll-snap-stop: always; }
+.carousel button {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 36px; height: 36px; padding: 0 0 3px; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, .85); color: #16181b; font-size: 24px; line-height: 1; cursor: pointer;
+}
+.carousel button[hidden] { display: none; }
+.carousel .prev { left: 10px; }
+.carousel .next { right: 10px; }
+.carousel .dots { position: absolute; bottom: 12px; left: 0; right: 0; display: flex; justify-content: center; gap: 6px; pointer-events: none; }
+.carousel .dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, .5); box-shadow: 0 0 3px rgba(0, 0, 0, .5); }
+.carousel .dots i.on { background: #fff; }

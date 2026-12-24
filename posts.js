@@ -1,9 +1,10 @@
 // Your pins. Add a new line to add a pin.
 //
-// Two kinds of pins:
+// Kinds of pins:
 //   Instagram post:  { ig: "https://www.instagram.com/p/XXXX/", tags: ["Design"] }
 //   YouTube video:   { yt: "VIDEO_ID", tags: ["Project"] }
 //   Your own work:   { img: "images/my-project.jpg", title: "Shop cart build", tags: ["Engineering"], link: "" }
+//   Carousel:        { imgs: ["images/a.jpg", "images/b.jpg"], title: "Two photos, one post", tags: ["Art"] }
 //
 // Tags can be anything; the filter buttons are built from whatever tags you use.
 
@@ -17,6 +18,7 @@ window.PINS = [
   { ig: IG + "p/DhBTsx_oSXp/", tags: ["Art/Frames"] },
   { ig: IG + "p/DhDcu3_AD3r/", tags: ["Art/Frames"] },
   { ig: IG + "p/DhNzeT0JZr3/", tags: ["Vibecode"] },
+  { imgs: ["images/reading-via-sister-1.jpg", "images/reading-via-sister-2.jpg"], title: "Reading via sister, Dec 26", tags: ["Wu-Wu"] },
   { ig: IG + "reel/DgP6f32vdxA/", tags: ["Vibecode"] },
   { ig: IG + "reel/Dgue8U0xBEh/", tags: ["Vibecode"] },
   { ig: IG + "reel/DfqOgGco3yg/", tags: ["Vibecode"] },
