@@ -18,7 +18,7 @@ window.PINS = [
   { ig: IG + "p/DhBTsx_oSXp/", tags: ["Art/Frames"] },
   { ig: IG + "p/DhDcu3_AD3r/", tags: ["Art/Frames"] },
   { ig: IG + "p/DhNzeT0JZr3/", tags: ["Vibecode"] },
-  { imgs: ["images/reading-via-sister-1.jpg", "images/reading-via-sister-2.jpg"], title: "Reading via sister, Dec 26", tags: ["Wu-Wu"] },
+  { imgs: ["images/reading-via-sister-1.jpg", "images/reading-via-sister-2.jpg"], title: "Reading via sister, Dec 26", tags: ["Art/Writing"] },
   { ig: IG + "reel/DgP6f32vdxA/", tags: ["Vibecode"] },
   { ig: IG + "reel/Dgue8U0xBEh/", tags: ["Vibecode"] },
   { ig: IG + "reel/DfqOgGco3yg/", tags: ["Vibecode"] },
