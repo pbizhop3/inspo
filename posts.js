@@ -15,6 +15,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/DhR4LsemjcH/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhYLzgosIyr/", tags: ["Vibecode"] },
   { ig: IG + "p/DhQctAAGETx/", tags: ["Art/Writing"] },
   { img: "images/claude-constitution-rule.jpg", title: "Claude's constitution update, via kaizenexecutive", tags: ["Vibecode"], link: "https://www.instagram.com/kaizenexecutive/" },
