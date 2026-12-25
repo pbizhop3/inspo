@@ -1,12 +1,10 @@
 :root {
-  --bg: #f4f1ea;
-  --ink: #16181b;
-  --muted: #6b6e73;
+  color-scheme: dark;   /* always dark, whatever the visitor's phone is set to */
+  --bg: #121314;
+  --ink: #f1efe9;
+  --muted: #9a9ca0;
   --accent: #e8552a;
-  --card: #ffffff;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #121314; --ink: #f1efe9; --muted: #9a9ca0; --card: #1d1f21; }
+  --card: #1d1f21;
 }
 
 * { box-sizing: border-box; }
@@ -83,3 +81,4 @@ footer a { color: var(--accent); font-weight: 500; }
 .carousel .dots { position: absolute; bottom: 12px; left: 0; right: 0; display: flex; justify-content: center; gap: 6px; pointer-events: none; }
 .carousel .dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, .5); box-shadow: 0 0 3px rgba(0, 0, 0, .5); }
 .carousel .dots i.on { background: #fff; }
+.pin iframe { color-scheme: light; }  /* Instagram embeds are light */
