@@ -15,6 +15,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/DhVYQX9jF70/", tags: ["Vibecode"] },
   { img: "images/app.jpg", title: "App", tags: ["Vibecode"], link: "" },
   { ig: IG + "p/DhU86UrDHoe/", tags: ["Vibecode"] },
   { img: "images/the-secret-sits.jpg", title: "The Secret Sits, Robert Frost", tags: ["Art/Writing"], link: "" },
