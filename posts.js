@@ -13,6 +13,7 @@ const IG = "https://www.instagram.com/";
 window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
   // { img: "images/example.jpg", title: "My first project", tags: ["Projects"] },
+  { img: "images/in-the-shadows.jpg", title: "In the shadows . . .", tags: ["Projects/Photography"], link: "" },
 
   // ---- Saved from "inspo 3" ----
   { ig: IG + "p/DhdNY6hDT3v/", tags: ["Art/Writing"] },
