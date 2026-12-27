@@ -15,6 +15,7 @@ window.PINS = [
   // { img: "images/example.jpg", title: "My first project", tags: ["Projects"] },
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/DhdNY6hDT3v/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhMffx3pfmj/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhdKe4YGrsD/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhcEtG2H4ns/", tags: ["Art/Writing"] },
