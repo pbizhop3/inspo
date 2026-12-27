@@ -60,7 +60,7 @@ function show(tag) {
 // Tags like "Design/Mechanical" become subfolders shown in a second row under Design.
 function drawFilters() {
   const all = [...new Set(PINS.flatMap(p => p.tags))];
-  const LAST = ["Project"];  // tabs pinned to the end
+  const LAST = ["Projects"];  // tabs pinned to the end
   const ORDER = ["Art", "Design", "Engineering", "Vibecode"];  // tab order; any other tag comes after these
   const rank = t => ORDER.includes(t) ? ORDER.indexOf(t) : ORDER.length;
   const names = [...new Set(all.map(t => t.split("/")[0]))].sort((a, b) => rank(a) - rank(b));

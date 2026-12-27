@@ -13,8 +13,8 @@ A Pinterest-style board of Instagram posts and your own projects.
 Open `posts.js` and add a line:
 ```js
 { ig: "https://www.instagram.com/p/XXXX/", tags: ["Design"] },
-{ img: "images/cart.jpg", title: "Shop cart build", tags: ["Project"] },
-{ imgs: ["images/a.jpg", "images/b.jpg"], title: "Carousel", tags: ["Project"] },
+{ img: "images/cart.jpg", title: "Shop cart build", tags: ["Projects"] },
+{ imgs: ["images/a.jpg", "images/b.jpg"], title: "Carousel", tags: ["Projects"] },
 ```
 
 ## Preview on your computer

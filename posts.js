@@ -2,7 +2,7 @@
 //
 // Kinds of pins:
 //   Instagram post:  { ig: "https://www.instagram.com/p/XXXX/", tags: ["Design"] }
-//   YouTube video:   { yt: "VIDEO_ID", tags: ["Project"] }
+//   YouTube video:   { yt: "VIDEO_ID", tags: ["Projects"] }
 //   Your own work:   { img: "images/my-project.jpg", title: "Shop cart build", tags: ["Engineering"], link: "" }
 //   Carousel:        { imgs: ["images/a.jpg", "images/b.jpg"], title: "Two photos, one post", tags: ["Art"] }
 //
@@ -12,7 +12,7 @@ const IG = "https://www.instagram.com/";
 
 window.PINS = [
   // ---- Your own projects go here (put photos in the images/ folder) ----
-  // { img: "images/example.jpg", title: "My first project", tags: ["Project"] },
+  // { img: "images/example.jpg", title: "My first project", tags: ["Projects"] },
 
   // ---- Saved from "inspo 3" ----
   { ig: IG + "p/DhcEtG2H4ns/", tags: ["Art/Writing"] },
@@ -106,9 +106,9 @@ window.PINS = [
   { ig: IG + "reel/DhA8V_xxwEK/", tags: ["Design/Mechanical"] },
   { ig: IG + "reel/Dd9Fa6dteth/", tags: ["Art/Audio Visual"] },
   // ---- Your projects (moved down 33) ----
-  { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Project"], link: "" },
-  { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Project"], link: "" },
-  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Project"], link: "" },
+  { img: "images/floor-plan.jpg", title: "Floor plan: gym, golf sim & shop", tags: ["Projects"], link: "" },
+  { img: "images/floor-plan-2.jpg", title: "Floor plan: theater & game room", tags: ["Projects"], link: "" },
+  { img: "images/two-kinds-of-time.jpg", title: "Two kinds of time", tags: ["Projects"], link: "" },
   { ig: IG + "reel/Deo0K8MuguD/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/DgxOFB0glRd/", tags: ["Art/Audio Visual"] },
   { ig: IG + "p/DhG_fvKkW2s/", tags: ["Engineering"] },
@@ -146,7 +146,7 @@ window.PINS = [
   { ig: IG + "p/CzqfvN5MAUF/", tags: ["Design/Architectural"] },
   { ig: IG + "reel/CzUrxbxuYFS/", tags: ["Design/Architectural"] },
   { ig: IG + "p/C1XLDbhILpd/", tags: ["Design/Architectural"] },
-  { img: "images/performance-and-the-mirror.jpg", title: "The Performance and the Mirror, 2024", tags: ["Project"], link: "performance-and-the-mirror.pdf" },
+  { img: "images/performance-and-the-mirror.jpg", title: "The Performance and the Mirror, 2024", tags: ["Projects"], link: "performance-and-the-mirror.pdf" },
   { ig: IG + "p/C5nio5Crr4j/", tags: ["Design/Architectural"] },
   { ig: IG + "p/C4XwK4cIHxj/", tags: ["Design/Architectural"] },
   { ig: IG + "p/CnZkiHOrDF6/", tags: ["Design/Architectural"] },
@@ -242,5 +242,5 @@ window.PINS = [
   { ig: IG + "p/Db0UGf9G4gc/", tags: [] },
   { ig: IG + "p/DaO4fcxjBuQ/", tags: ["Design/Architectural"] },
   { ig: IG + "p/DgxcN5ItB6Y/", tags: [] },
-  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Project"] },
+  { yt: "5yfYnbRAyuY", title: "Experiment 1 via TouchDesigner, 2022", tags: ["Projects"] },
 ];
