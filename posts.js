@@ -16,6 +16,7 @@ window.PINS = [
   { img: "images/in-the-shadows.jpg", title: "In the shadows . . .", tags: ["Projects/Photography"], link: "" },
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/Dg6AlW7Arei/", tags: ["Art/Frames"] },
   { ig: IG + "p/DhQbvLOqMVj/", tags: ["Engineering"] },
   { ig: IG + "p/DhdW8ZnJD0r/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhGSxIFCN4l/", tags: ["Art/Writing"] },
