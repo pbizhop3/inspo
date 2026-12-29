@@ -11,9 +11,7 @@
 const IG = "https://www.instagram.com/";
 
 window.PINS = [
-  // ---- Your own projects go here (put photos in the images/ folder) ----
-  // { img: "images/example.jpg", title: "My first project", tags: ["Projects"] },
-  { img: "images/in-the-shadows.jpg", title: "In the shadows . . .", tags: ["Projects/Photography"], link: "" },
+  // Newest pins go at the top, including your own projects (put photos in the images/ folder).
 
   // ---- Saved from "inspo 3" ----
   { ig: IG + "p/DhY27ONhNlq/", tags: ["Art/Writing"] },
@@ -43,6 +41,7 @@ window.PINS = [
   { ig: IG + "p/DhdjAxLhBdR/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhR5AyEGrnv/", tags: ["Art/Writing"] },
   { ig: IG + "p/Dhb3l2fDUEn/", tags: ["Art/Writing"] },
+  { img: "images/in-the-shadows.jpg", title: "In the shadows . . .", tags: ["Projects/Photography"], link: "" },
   { ig: IG + "p/DhdNY6hDT3v/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhMffx3pfmj/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhdKe4YGrsD/", tags: ["Art/Writing"] },
