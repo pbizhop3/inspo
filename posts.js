@@ -14,6 +14,7 @@ window.PINS = [
   // Newest pins go at the top, including your own projects (put photos in the images/ folder).
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/Dhit0SvDSvM/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhN6DnJt4ND/", tags: ["Art/Frames"] },
   { ig: IG + "p/Dhgo_WXJN1q/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhY27ONhNlq/", tags: ["Art/Writing"] },
