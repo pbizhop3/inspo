@@ -14,6 +14,7 @@ window.PINS = [
   // Newest pins go at the top, including your own projects (put photos in the images/ folder).
 
   // ---- Saved from "inspo 3" ----
+  { img: "images/year-in-cartoons-2026.jpg", title: "2026: The year in cartoons, Theo Moudakis, Toronto Star", tags: ["Art/Writing"], link: "" },
   { ig: IG + "p/DgxfxbhDdGN/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhSMXWZpPeU/", tags: ["Art/Writing"] },
   { ig: IG + "reel/DfSUIlCKgaJ/", tags: ["Art/Audio Visual"] },
