@@ -16,6 +16,7 @@ window.PINS = [
   { img: "images/in-the-shadows.jpg", title: "In the shadows . . .", tags: ["Projects/Photography"], link: "" },
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/DhgV4YoFtpq/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhgTmlhRXVw/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhgOP2uNvtu/", tags: ["Art/Writing"] },
   { img: "images/tom-brady-getting-up.jpg", title: "Getting up, Tom Brady (via OK!)", tags: ["Art/Writing"], link: "" },
