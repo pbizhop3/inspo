@@ -14,6 +14,7 @@ window.PINS = [
   // Newest pins go at the top, including your own projects (put photos in the images/ folder).
 
   // ---- Saved from "inspo 3" ----
+  { ig: IG + "p/DhWqdW9HcQH/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhlSuB8Dql7/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhbfpGLAFeg/", tags: ["Engineering"] },
   { img: "images/riverside-north-porch.jpg", title: "Floor plan: Riverside north porch", tags: ["Projects"], link: "" },
