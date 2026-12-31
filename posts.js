@@ -14,6 +14,7 @@ window.PINS = [
   // Newest pins go at the top, including your own projects (put photos in the images/ folder).
 
   // ---- Saved from "inspo 3" ----
+  { img: "images/jjellisart-abstract.jpg", title: "Abstract painting, jjellisart", tags: ["Art/Frames"], link: "https://www.instagram.com/jjellisart/" },
   { ig: IG + "p/Dhn6ilmDVdq/", tags: ["Art/Writing"] },
   { ig: IG + "p/Dhl68W1inD4/", tags: ["Art/Writing"] },
   { ig: IG + "p/DhZEfPLRifv/", tags: ["Art/Writing"] },
